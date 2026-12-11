@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="All Rights Reserved"
+[[mods]]
+modId="mysticarts"
+version="2.5.2"
+displayName="Mystic Arts"
+logoFile="pack.png"
+description="Doctor Strange and Doctor Doom. Study the mystic arts or master Latverian magic and technology."
+
+[[dependencies.mysticarts]]
+modId="forge"
+mandatory=true
+versionRange="[47,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mysticarts]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.mysticarts]]
+modId="palladium"
+mandatory=true
+versionRange="[4.5.4,4.6)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.mysticarts]]
+modId="curios"
+mandatory=true
+versionRange="[5.14.1,6)"
+ordering="AFTER"
+side="BOTH"

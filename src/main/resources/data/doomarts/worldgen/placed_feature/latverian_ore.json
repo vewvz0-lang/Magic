@@ -1,0 +1,8 @@
+{
+  "feature": "doomarts:latverian_ore",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

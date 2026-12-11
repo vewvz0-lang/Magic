@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LIG",
+    "IEI",
+    "GIL"
+  ],
+  "key": {
+    "L": {
+      "item": "doomarts:latverian_ingot"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "E": {
+      "item": "minecraft:emerald"
+    },
+    "G": {
+      "item": "minecraft:glowstone_dust"
+    }
+  },
+  "result": {
+    "item": "doomarts:latverian_rune",
+    "count": 2
+  }
+}

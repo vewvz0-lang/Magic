@@ -1,0 +1,41 @@
+{
+  "loader": "forge:separate_transforms",
+  "textures": {
+    "particle": "mysticarts:item/sling_ring_band"
+  },
+  "base": {
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "mysticarts:item/sling_ring"
+    }
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "textures": {
+        "particle": "mysticarts:item/sling_ring_band"
+      },
+      "elements": []
+    },
+    "firstperson_lefthand": {
+      "textures": {
+        "particle": "mysticarts:item/sling_ring_band"
+      },
+      "elements": []
+    },
+    "thirdperson_righthand": {
+      "textures": {
+        "particle": "mysticarts:item/sling_ring_band"
+      },
+      "elements": []
+    },
+    "thirdperson_lefthand": {
+      "textures": {
+        "particle": "mysticarts:item/sling_ring_band"
+      },
+      "elements": []
+    },
+    "fixed": {
+      "parent": "mysticarts:item/sling_ring_held"
+    }
+  }
+}

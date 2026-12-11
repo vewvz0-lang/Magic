@@ -1,0 +1,32 @@
+{
+  "loader": "forge:separate_transforms",
+  "textures": {
+    "particle": "mysticarts:item/book_vishanti_leather"
+  },
+  "base": {
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "mysticarts:item/book_vishanti"
+    }
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "parent": "mysticarts:item/book_vishanti_held"
+    },
+    "firstperson_lefthand": {
+      "parent": "mysticarts:item/book_vishanti_held"
+    },
+    "thirdperson_righthand": {
+      "parent": "mysticarts:item/book_vishanti_held"
+    },
+    "thirdperson_lefthand": {
+      "parent": "mysticarts:item/book_vishanti_held"
+    },
+    "ground": {
+      "parent": "mysticarts:item/book_vishanti_held"
+    },
+    "fixed": {
+      "parent": "mysticarts:item/book_vishanti_held"
+    }
+  }
+}

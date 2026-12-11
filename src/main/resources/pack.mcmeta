@@ -1,0 +1,4 @@
+{
+  "pack": { "pack_format": 15, "description": "Mystic Arts — Doctor Strange and Doctor Doom", "id": "mysticarts", "version": "2.5.2" },
+  "dependencies": { "common": { "minecraft": "1.20.1", "palladium": ">=4.5.4 <4.6.0" } }
+}

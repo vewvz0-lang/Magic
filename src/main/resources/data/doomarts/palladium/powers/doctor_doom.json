@@ -1,0 +1,3715 @@
+{
+  "name": {
+    "translate": "power.doomarts.doom"
+  },
+  "icon": {
+    "type": "palladium:texture",
+    "texture": "doomarts:textures/gui/power/doctor_doom.png"
+  },
+  "gui_display_type": "tree",
+  "persistent_data": true,
+  "background": "doomarts:textures/gui/tree.png",
+  "primary_color": "#3DDC84",
+  "secondary_color": "#145A2E",
+  "abilities": {
+    "shot": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.shot"
+      },
+      "description": {
+        "translate": "ability.doomarts.shot.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/shot.png"
+      },
+      "list_index": 0,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "shot",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "shot_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.shot"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.shot.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/shot.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "shot",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "shot_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.shot"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.shot.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/shot.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "shot",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "shot_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.shot"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.shot.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/shot.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "shot",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "shot_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.shot"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.shot.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/shot.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "shot",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "laser": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.laser"
+      },
+      "description": {
+        "translate": "ability.doomarts.laser.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/laser.png"
+      },
+      "list_index": 1,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        1.12
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "laser",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:held",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "laser_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.laser"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.laser.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/laser.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        1.12
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "laser",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "laser_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.laser"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.laser.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/laser.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        1.12
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "laser",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "laser_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.laser"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.laser.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/laser.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        1.12
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "laser",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "laser_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.laser"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.laser.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/laser.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        1.12
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "laser",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "flight": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.flight"
+      },
+      "description": {
+        "translate": "ability.doomarts.flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        2.24
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "flight",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "flight_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.flight"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        2.24
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "flight",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "flight_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.flight"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        2.24
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "flight",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "flight_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.flight"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        2.24
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "flight",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "flight_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.flight"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        2.24
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "flight",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "overdrive": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.overdrive"
+      },
+      "description": {
+        "translate": "ability.doomarts.overdrive.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/overdrive.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        3.36
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "overdrive",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "overdrive_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.overdrive"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.overdrive.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/overdrive.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        3.36
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "overdrive",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "overdrive_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.overdrive"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.overdrive.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/overdrive.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        3.36
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "overdrive",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "overdrive_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.overdrive"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.overdrive.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/overdrive.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        3.36
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "overdrive",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "overdrive_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.overdrive"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.overdrive.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/overdrive.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        3.36
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "overdrive",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "projectile_guard": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.projectile_guard"
+      },
+      "description": {
+        "translate": "ability.doomarts.projectile_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/projectile_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        4.48
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "projectile_guard",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "projectile_guard_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.projectile_guard"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.projectile_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/projectile_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        4.48
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "projectile_guard",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "projectile_guard_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.projectile_guard"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.projectile_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/projectile_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        4.48
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "projectile_guard",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "projectile_guard_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.projectile_guard"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.projectile_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/projectile_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        4.48
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "projectile_guard",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "projectile_guard_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.projectile_guard"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.projectile_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/projectile_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        4.48
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "projectile_guard",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blast_guard": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.blast_guard"
+      },
+      "description": {
+        "translate": "ability.doomarts.blast_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blast_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        5.6
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blast_guard",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blast_guard_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blast_guard"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blast_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blast_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        5.6
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blast_guard",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blast_guard_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blast_guard"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blast_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blast_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        5.6
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blast_guard",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blast_guard_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blast_guard"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blast_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blast_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        5.6
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blast_guard",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blast_guard_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blast_guard"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blast_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blast_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        5.6
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blast_guard",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "lava_guard": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.lava_guard"
+      },
+      "description": {
+        "translate": "ability.doomarts.lava_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/lava_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        6.72
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "lava_guard",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "lava_guard_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.lava_guard"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.lava_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/lava_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        6.72
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "lava_guard",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "lava_guard_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.lava_guard"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.lava_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/lava_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        6.72
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "lava_guard",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "lava_guard_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.lava_guard"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.lava_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/lava_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        6.72
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "lava_guard",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "lava_guard_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.lava_guard"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.lava_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/lava_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        6.72
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "lava_guard",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "drown_guard": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.drown_guard"
+      },
+      "description": {
+        "translate": "ability.doomarts.drown_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/drown_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        7.84
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "drown_guard",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "drown_guard_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.drown_guard"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.drown_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/drown_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        7.84
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "drown_guard",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "drown_guard_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.drown_guard"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.drown_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/drown_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        7.84
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "drown_guard",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "drown_guard_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.drown_guard"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.drown_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/drown_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        7.84
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "drown_guard",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "drown_guard_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.drown_guard"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.drown_guard.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/drown_guard.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        7.84
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "drown_guard",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "force": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.force"
+      },
+      "description": {
+        "translate": "ability.doomarts.force.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/force.png"
+      },
+      "list_index": 2,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        8.96
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "force",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "force_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.force"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.force.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/force.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        8.96
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "force",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "force_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.force"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.force.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/force.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        8.96
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "force",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "force_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.force"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.force.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/force.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        8.96
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "force",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "force_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.force"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.force.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/force.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        8.96
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "force",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "telekinesis": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.telekinesis"
+      },
+      "description": {
+        "translate": "ability.doomarts.telekinesis.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/telekinesis.png"
+      },
+      "list_index": 3,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        10.08
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "telekinesis",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:held",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "telekinesis_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.telekinesis"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.telekinesis.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/telekinesis.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        10.08
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "telekinesis",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "telekinesis_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.telekinesis"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.telekinesis.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/telekinesis.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        10.08
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "telekinesis",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "telekinesis_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.telekinesis"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.telekinesis.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/telekinesis.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        10.08
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "telekinesis",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "telekinesis_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.telekinesis"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.telekinesis.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/telekinesis.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        10.08
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "telekinesis",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "rune_circle": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.rune_circle"
+      },
+      "description": {
+        "translate": "ability.doomarts.rune_circle.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/rune_circle.png"
+      },
+      "list_index": 4,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        11.2
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "rune_circle",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "rune_circle_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.rune_circle"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.rune_circle.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/rune_circle.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        11.2
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "rune_circle",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "rune_circle_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.rune_circle"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.rune_circle.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/rune_circle.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        11.2
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "rune_circle",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "rune_circle_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.rune_circle"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.rune_circle.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/rune_circle.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        11.2
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "rune_circle",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "rune_circle_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.rune_circle"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.rune_circle.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/rune_circle.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        11.2
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "rune_circle",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "curse": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.curse"
+      },
+      "description": {
+        "translate": "ability.doomarts.curse.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/curse.png"
+      },
+      "list_index": 5,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        12.32
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "curse",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "curse_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.curse"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.curse.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/curse.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        12.32
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "curse",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "curse_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.curse"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.curse.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/curse.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        12.32
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "curse",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "curse_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.curse"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.curse.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/curse.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        12.32
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "curse",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "curse_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.curse"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.curse.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/curse.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        12.32
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "curse",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "hellfire": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.hellfire"
+      },
+      "description": {
+        "translate": "ability.doomarts.hellfire.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/hellfire.png"
+      },
+      "list_index": 6,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        13.44
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "hellfire",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "hellfire_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.hellfire"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.hellfire.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/hellfire.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        13.44
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "hellfire",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "hellfire_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.hellfire"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.hellfire.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/hellfire.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        13.44
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "hellfire",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "hellfire_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.hellfire"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.hellfire.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/hellfire.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        13.44
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "hellfire",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "hellfire_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.hellfire"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.hellfire.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/hellfire.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        13.44
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "hellfire",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "throne": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.throne"
+      },
+      "description": {
+        "translate": "ability.doomarts.throne.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/throne.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        14.56
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "throne",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "throne_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.throne"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.throne.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/throne.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        14.56
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "throne",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "throne_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.throne"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.throne.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/throne.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        14.56
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "throne",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "throne_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.throne"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.throne.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/throne.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        14.56
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "throne",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "throne_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.throne"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.throne.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/throne.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        14.56
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "throne",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blink": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.blink"
+      },
+      "description": {
+        "translate": "ability.doomarts.blink.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blink.png"
+      },
+      "list_index": 7,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        15.68
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blink",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "blink_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blink"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blink.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blink.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        15.68
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blink",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blink_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blink"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blink.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blink.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        15.68
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blink",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blink_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blink"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blink.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blink.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        15.68
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blink",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "blink_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.blink"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.blink.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/blink.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        15.68
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "blink",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "chains": {
+      "type": "doomarts:cast",
+      "title": {
+        "translate": "ability.doomarts.chains"
+      },
+      "description": {
+        "translate": "ability.doomarts.chains.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/chains.png"
+      },
+      "list_index": 8,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        16.8
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "chains",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "chains_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.chains"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.chains.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/chains.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        16.8
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "chains",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "chains_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.chains"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.chains.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/chains.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        16.8
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "chains",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "chains_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.chains"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.chains.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/chains.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        16.8
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "chains",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "chains_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.chains"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.chains.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/chains.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        16.8
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "chains",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_health": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.stat_health"
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_health.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_health.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        17.92
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_health",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_health_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_health"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_health.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_health.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        17.92
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_health",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_health_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_health"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_health.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_health.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        17.92
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_health",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_health_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_health"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_health.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_health.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        17.92
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_health",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_health_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_health"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_health.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_health.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        17.92
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_health",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_energy": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.stat_energy"
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_energy.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_energy.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        19.04
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_energy",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_energy_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_energy"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_energy.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_energy.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        19.04
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_energy",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_energy_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_energy"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_energy.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_energy.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        19.04
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_energy",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_energy_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_energy"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_energy.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_energy.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        19.04
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_energy",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_energy_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_energy"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_energy.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_energy.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        19.04
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_energy",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_power": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.stat_power"
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_power.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_power.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        20.16
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_power",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_power_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_power"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_power.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_power.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        20.16
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_power",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_power_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_power"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_power.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_power.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        20.16
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_power",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_power_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_power"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_power.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_power.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        20.16
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_power",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_power_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_power"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_power.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_power.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        20.16
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_power",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_radius": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.stat_radius"
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_radius.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_radius.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        21.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_radius",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_radius_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_radius"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_radius.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_radius.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        21.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_radius",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_radius_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_radius"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_radius.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_radius.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        21.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_radius",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_radius_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_radius"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_radius.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_radius.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        21.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_radius",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_radius_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_radius"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_radius.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_radius.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        21.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_radius",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_flight": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "ability.doomarts.stat_flight"
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.0,
+        22.4
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_flight",
+            "rank": 1
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_flight_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_flight"
+          },
+          2
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.98,
+        22.4
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_flight",
+            "rank": 2
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_flight_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_flight"
+          },
+          3
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.96,
+        22.4
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_flight",
+            "rank": 3
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_flight_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_flight"
+          },
+          4
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.94,
+        22.4
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_flight",
+            "rank": 4
+          }
+        ],
+        "enabling": []
+      }
+    },
+    "stat_flight_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "gui.doomarts.rank",
+        "with": [
+          {
+            "translate": "ability.doomarts.stat_flight"
+          },
+          5
+        ]
+      },
+      "description": {
+        "translate": "ability.doomarts.stat_flight.desc"
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "doomarts:textures/gui/art/stat_flight.png"
+      },
+      "list_index": -1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.92,
+        22.4
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "doomarts:rank",
+            "art": "stat_flight",
+            "rank": 5
+          }
+        ],
+        "enabling": []
+      }
+    }
+  }
+}

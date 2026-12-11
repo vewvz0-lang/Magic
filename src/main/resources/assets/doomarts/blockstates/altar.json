@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "socketed=false": {
+      "model": "doomarts:block/altar"
+    },
+    "socketed=true": {
+      "model": "doomarts:block/altar_socketed"
+    }
+  }
+}

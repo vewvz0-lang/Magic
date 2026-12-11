@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "mysticarts:block/dark_altar"
+    },
+    "lit=true": {
+      "model": "mysticarts:block/dark_altar_lit"
+    }
+  }
+}

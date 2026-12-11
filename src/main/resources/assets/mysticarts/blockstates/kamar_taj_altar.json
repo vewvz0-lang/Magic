@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "mysticarts:block/kamar_taj_altar"
+    },
+    "lit=true": {
+      "model": "mysticarts:block/kamar_taj_altar_lit"
+    }
+  }
+}

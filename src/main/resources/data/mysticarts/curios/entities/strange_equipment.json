@@ -1,0 +1,4 @@
+{
+  "entities": ["minecraft:player"],
+  "slots": ["mysticarts_grimoire", "ring", "necklace"]
+}

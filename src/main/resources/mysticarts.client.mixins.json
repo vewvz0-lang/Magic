@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.mysticarts.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "NativeTreeBackground",
+    "NativeTreeLockIcons",
+    "NativePowerTabs",
+    "NativePowerTabHolder",
+    "NativeBookPowerSync",
+    "PalladiumEntityDataThread",
+    "TimeClientLevel",
+    "TimeParticles"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "MysticSuperpowerRemove",
+    "TimeServerLevel",
+    "TimeBlockState",
+    "TimeFluidState",
+    "TimeBlockEntity",
+    "TimeServerPlayer",
+    "TimePlayerPackets"
+  ]
+}

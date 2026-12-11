@@ -1,0 +1,37 @@
+{
+  "target": "minecraft:chests/ancient_city",
+  "add_pools": [
+    {
+      "name": "mysticarts_strange_runes",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.3
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticarts:rune_vishanti",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticarts:rune_agamotto",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticarts:rune_cyttorak",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticarts:rune_darkhold",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

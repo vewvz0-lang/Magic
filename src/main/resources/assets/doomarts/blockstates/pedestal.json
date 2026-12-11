@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "socketed=false": {
+      "model": "doomarts:block/pedestal"
+    },
+    "socketed=true": {
+      "model": "doomarts:block/pedestal_socketed"
+    }
+  }
+}

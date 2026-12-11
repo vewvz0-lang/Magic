@@ -1,0 +1,45 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.42'
+}
+version = '2.5.2'
+group = 'dev.mysticarts'
+base.archivesName = 'MysticArts-1.20.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            mods { mysticarts { source sourceSets.main } }
+        }
+        client {}
+        server { args '--nogui' }
+    }
+}
+repositories {
+    maven {
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup 'top.theillusivec4.curios' }
+    }
+    maven {
+        url = 'https://maven.threetag.net'
+        content { includeGroup 'net.threetag' }
+    }
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.4.0'
+    implementation fg.deobf('maven.modrinth:threetag-palladium:39D1K3Xa')
+    implementation fg.deobf('top.theillusivec4.curios:curios-forge:5.14.1+1.20.1')
+    compileOnly('net.threetag:palladiumcore-forge:1.0.1+1.20.1') { transitive = false }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.named('jar').configure {
+    manifest.attributes('MixinConfigs': 'mysticarts.client.mixins.json,doomarts.mixins.json')
+    finalizedBy 'reobfJar'
+}
+

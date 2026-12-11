@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "mysticarts:kamar_taj_altar",
+    "mysticarts:dark_altar",
+    "mysticarts:rune_pedestal",
+    "mysticarts:dark_pedestal",
+    "#doomarts:latverian_pickaxe"
+  ]
+}

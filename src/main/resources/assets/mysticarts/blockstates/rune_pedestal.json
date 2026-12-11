@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "mysticarts:block/rune_pedestal"
+    },
+    "lit=true": {
+      "model": "mysticarts:block/rune_pedestal_lit"
+    }
+  }
+}

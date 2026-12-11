@@ -1,0 +1,826 @@
+{
+  "name": {
+    "translate": "power.mysticarts.agamotto"
+  },
+  "icon": {
+    "type": "palladium:texture",
+    "texture": "mysticarts:textures/gui/power/agamotto.png"
+  },
+  "gui_display_type": "tree",
+  "persistent_data": true,
+  "background": "mysticarts:textures/gui/light_paper.png",
+  "primary_color": "#6fe7a5",
+  "secondary_color": "#27675f",
+  "abilities": {
+    "eye": {
+      "type": "mysticarts:strange_spell",
+      "title": {
+        "translate": "spell.mysticarts.eye"
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.eye.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.eye.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.2"
+                },
+                90
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/eye.png"
+      },
+      "list_index": 0,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "eye",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "eye_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.eye"
+          },
+          2
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.eye.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.eye.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.2"
+                },
+                90
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/eye.png"
+      },
+      "list_index": 0,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.9,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "eye",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    "eye_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.eye"
+          },
+          3
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.eye.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.eye.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.2"
+                },
+                90
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/eye.png"
+      },
+      "list_index": 0,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.8,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "eye",
+            "rank": 3
+          }
+        ]
+      }
+    },
+    "eye_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.eye"
+          },
+          4
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.eye.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.eye.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.2"
+                },
+                90
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/eye.png"
+      },
+      "list_index": 0,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.7,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "eye",
+            "rank": 4
+          }
+        ]
+      }
+    },
+    "eye_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.eye"
+          },
+          5
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.eye.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.eye.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.2"
+                },
+                90
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/eye.png"
+      },
+      "list_index": 0,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.6,
+        0.0
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "eye",
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "loop": {
+      "type": "mysticarts:strange_spell",
+      "title": {
+        "translate": "spell.mysticarts.loop"
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.loop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.loop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/loop.png"
+      },
+      "list_index": 1,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        0.64
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "loop",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "loop_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.loop"
+          },
+          2
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.loop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.loop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/loop.png"
+      },
+      "list_index": 1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.9,
+        0.64
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "loop",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    "loop_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.loop"
+          },
+          3
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.loop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.loop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/loop.png"
+      },
+      "list_index": 1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.8,
+        0.64
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "loop",
+            "rank": 3
+          }
+        ]
+      }
+    },
+    "loop_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.loop"
+          },
+          4
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.loop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.loop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/loop.png"
+      },
+      "list_index": 1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.7,
+        0.64
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "loop",
+            "rank": 4
+          }
+        ]
+      }
+    },
+    "loop_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.loop"
+          },
+          5
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.loop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.loop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/loop.png"
+      },
+      "list_index": 1,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.6,
+        0.64
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "loop",
+            "rank": 5
+          }
+        ]
+      }
+    },
+    "time_stop": {
+      "type": "mysticarts:strange_spell",
+      "title": {
+        "translate": "spell.mysticarts.time_stop"
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.time_stop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.time_stop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/time_stop.png"
+      },
+      "list_index": 2,
+      "bar_color": "green",
+      "hidden_in_bar": false,
+      "gui_position": [
+        0.0,
+        1.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "time_stop",
+            "rank": 1
+          }
+        ],
+        "enabling": [
+          {
+            "type": "palladium:action",
+            "cooldown": 0
+          }
+        ]
+      }
+    },
+    "time_stop_rank_2": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.time_stop"
+          },
+          2
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.time_stop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.time_stop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/time_stop.png"
+      },
+      "list_index": 2,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        0.9,
+        1.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "time_stop",
+            "rank": 2
+          }
+        ]
+      }
+    },
+    "time_stop_rank_3": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.time_stop"
+          },
+          3
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.time_stop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.time_stop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/time_stop.png"
+      },
+      "list_index": 2,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        1.8,
+        1.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "time_stop",
+            "rank": 3
+          }
+        ]
+      }
+    },
+    "time_stop_rank_4": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.time_stop"
+          },
+          4
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.time_stop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.time_stop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/time_stop.png"
+      },
+      "list_index": 2,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        2.7,
+        1.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "time_stop",
+            "rank": 4
+          }
+        ]
+      }
+    },
+    "time_stop_rank_5": {
+      "type": "palladium:dummy",
+      "title": {
+        "translate": "mysticarts.rank.title",
+        "with": [
+          {
+            "translate": "spell.mysticarts.time_stop"
+          },
+          5
+        ]
+      },
+      "description": {
+        "unlocked": {
+          "translate": "spell.mysticarts.time_stop.desc"
+        },
+        "locked": {
+          "translate": "spell.mysticarts.time_stop.desc",
+          "extra": [
+            {
+              "text": "\n"
+            },
+            {
+              "translate": "mysticarts.rank.tier",
+              "with": [
+                {
+                  "translate": "mysticarts.tier.3"
+                },
+                180
+              ]
+            }
+          ]
+        }
+      },
+      "icon": {
+        "type": "palladium:texture",
+        "texture": "mysticarts:textures/gui/spell/time_stop.png"
+      },
+      "list_index": 2,
+      "bar_color": "green",
+      "hidden_in_bar": true,
+      "gui_position": [
+        3.6,
+        1.28
+      ],
+      "conditions": {
+        "unlocking": [
+          {
+            "type": "mysticarts:strange_rank",
+            "upgrade": "time_stop",
+            "rank": 5
+          }
+        ]
+      }
+    }
+  }
+}

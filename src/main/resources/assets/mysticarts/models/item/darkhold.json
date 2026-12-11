@@ -1,0 +1,32 @@
+{
+  "loader": "forge:separate_transforms",
+  "textures": {
+    "particle": "mysticarts:item/darkhold_leather"
+  },
+  "base": {
+    "parent": "minecraft:item/generated",
+    "textures": {
+      "layer0": "mysticarts:item/darkhold"
+    }
+  },
+  "perspectives": {
+    "firstperson_righthand": {
+      "parent": "mysticarts:item/darkhold_held"
+    },
+    "firstperson_lefthand": {
+      "parent": "mysticarts:item/darkhold_held"
+    },
+    "thirdperson_righthand": {
+      "parent": "mysticarts:item/darkhold_held"
+    },
+    "thirdperson_lefthand": {
+      "parent": "mysticarts:item/darkhold_held"
+    },
+    "ground": {
+      "parent": "mysticarts:item/darkhold_held"
+    },
+    "fixed": {
+      "parent": "mysticarts:item/darkhold_held"
+    }
+  }
+}

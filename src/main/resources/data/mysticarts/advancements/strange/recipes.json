@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "amethyst": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:amethyst_shard"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "mysticarts:strange/rune_vishanti",
+      "mysticarts:strange/rune_agamotto",
+      "mysticarts:strange/rune_cyttorak",
+      "mysticarts:strange/rune_darkhold",
+      "mysticarts:strange/sling_ring",
+      "mysticarts:strange/levitation_cloak",
+      "mysticarts:strange/eye_of_agamotto",
+      "mysticarts:strange/blank_scroll",
+      "mysticarts:strange/renunciation_seal",
+      "mysticarts:strange/kamar_taj_altar",
+      "mysticarts:strange/dark_altar",
+      "mysticarts:strange/rune_pedestal",
+      "mysticarts:strange/dark_pedestal"
+    ]
+  }
+}

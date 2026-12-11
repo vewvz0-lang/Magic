@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mysticarts:book_vishanti",
+    "mysticarts:darkhold",
+    "doomarts:vishanti",
+    "doomarts:darkhold"
+  ]
+}
